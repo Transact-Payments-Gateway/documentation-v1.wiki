@@ -34,3 +34,8 @@ The example below shows how you the details of how to obtain the token on our sa
     }
 }
 ```
+
+## Tips about API Authentication
+Once you receive the token, you need to always pass it  in the authorization header for every request to our API.
+
+The token expires 1 hour (3600 seconds) after generation. You need to request new tokens after expiry.
