@@ -29,7 +29,7 @@ The example below shows how you the details of how to obtain the token on our sa
     "statusCode": 200,
     "statusMessage": "Token generated successfully.",
     "payload": {
-        "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImIwNmExMTkxNThlOGIyODIxNzE0MThhNjdkZWE4Mzc0MGI1ZWU3N2UiLC...",
+        "token": "eyJhbGciOiJSUzI1NiIsImtpZCI6ImIwNmExMTkxNThlOGIyODIxNzE0MThhNjdkZWE4Mzc0MG...",
         "expiresIn": 3600
     }
 }
