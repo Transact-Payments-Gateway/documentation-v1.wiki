@@ -13,7 +13,11 @@ The example below shows how you the details of how to obtain the Paypal Access T
 
 **HEADERS:**
 `Content-Type: 'application/json'` 
+
 `Accept: 'application/json'`
+
+`Authorization: 'Bearer YOUR_BEARER_TOKEN'`
+
 
 **BODY:**
 ```
