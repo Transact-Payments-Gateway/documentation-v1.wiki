@@ -9,9 +9,12 @@ The example below shows how you the details of how to obtain the Paypal Access T
 
 **HTTP Method:** `POST`
 
-**URL:** `https://sandbox.transact.co.ke/api/paypal/access-token`
+**URL:** 
+
+`https://sandbox.transact.co.ke/api/paypal/access-token`
 
 **HEADERS:**
+
 `Content-Type: 'application/json'` 
 
 `Accept: 'application/json'`
@@ -20,6 +23,7 @@ The example below shows how you the details of how to obtain the Paypal Access T
 
 
 **BODY:**
+
 ```
 {
     "transactPaypalAppId": "525544-6433-4e9d-a449-d6d52099c36e"
