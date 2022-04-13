@@ -1,7 +1,7 @@
-## Authentication
+## Authenticate
 Use the [Authentication API](https://github.com/Transact-Payments-Gateway/documentation-v1/wiki/API-Authentication) to obtain the Bearer token you will use to make requests to the Paypal API
 
-## Paypal Access Token
+## Obtain the Paypal Access Token
 To access the Paypal access token, make a `POST` request containing your `transactPaypalAppId` to `/api/paypal/access-token`. The transactPaypalAppId is found on your TransactGateway portal, once you have set up PayPal.
 
 The example below shows how you the details of how to obtain the Paypal Access Token on our sandbox environment. You can test this on [Postman](https://www.postman.com/) or your favorite API testing tool.
