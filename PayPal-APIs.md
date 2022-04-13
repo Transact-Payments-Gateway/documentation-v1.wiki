@@ -39,3 +39,4 @@ The example below shows how you the details of how to obtain the Paypal Access T
 }
 ```
 
+You only need to get this PayPal Token Once - Our service will always ensure you have a fresh token going forward.
