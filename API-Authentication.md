@@ -1,6 +1,6 @@
 To access the Transact Payments Gateway APIs, the client needs to be authenticated.
 
-To authenticate, the client application must send a  [JSON Web Token (JWT)](https://jwt.io)  in the authorization header of the HTTP request to our API.
+To authenticate, the client application must send a  [JSON Web Token (JWT)](https://jwt.io)  in the `Authorization` header of the HTTP request to our API.
 
 To obtain this JWT, you send a `POST` request with your username and password to the endpoint `/api/auth/bearer-token`. We will authenticate your credentials and if successful, we will return to you the token and the expiration.
 
