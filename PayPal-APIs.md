@@ -1,0 +1,2 @@
+## Authentication
+Use the [Authentication API](https://github.com/Transact-Payments-Gateway/documentation-v1/wiki/API-Authentication) to obtain the Bearer token you will use to make requests to the Paypal API
